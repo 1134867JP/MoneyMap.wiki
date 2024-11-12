@@ -4,7 +4,7 @@ Esta seção explora as funcionalidades do [Nome do App], mostrando como cada um
 
 ## Índice
 
-1. [Gestão Financeira](## Gestão Financeira)  
+1. [Gestão Financeira](#gestao-financeira)  
 2. [Notificações e Alertas](#notificacoes-e-alertas)  
 3. [Configurações do Usuário](#configuracoes-do-usuario)  
 
