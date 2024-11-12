@@ -24,7 +24,7 @@ Esta Wiki oferece uma visão detalhada do funcionamento do aplicativo, incluindo
    - Passo a Passo para Configuração
 
 4. **[Guia do Usuário](#guia-do-usuario)**  
-   - Como Usar o [Nome do App]
+   - Como Usar o MoneyMap
    - Exemplos de Uso
 
 5. **[Desenvolvimento e Contribuição](#desenvolvimento-e-contribuicao)**  
@@ -32,22 +32,15 @@ Esta Wiki oferece uma visão detalhada do funcionamento do aplicativo, incluindo
    - Instruções para Contribuidores
    - Boas Práticas
 
-6. **[FAQ](#faq)**  
-   - Perguntas Frequentes
-
-7. **[Roadmap](#roadmap)**  
-   - Funcionalidades Planejadas
-   - Atualizações Futuras
-
 ---
 
 ## Introdução
 
-O objetivo do [Nome do App] é proporcionar aos restaurantes uma ferramenta intuitiva para gerenciar seus pedidos e finanças de maneira eficiente. Ele foi pensado para atender às principais necessidades de controle operacional e financeiro, oferecendo uma interface amigável e funcionalidades completas.
+O objetivo do MoneyMap é proporcionar aos restaurantes uma ferramenta intuitiva para gerenciar seus pedidos e finanças de maneira eficiente. Ele foi pensado para atender às principais necessidades de controle operacional e financeiro, oferecendo uma interface amigável e funcionalidades completas.
 
 ## Funcionalidades
 
-O [Nome do App] oferece:
+O MoneyMap oferece:
 - **Controle de Pedidos:** Gerencie pedidos em tempo real, atualize status e rastreie o histórico de cada pedido.
 - **Gestão Financeira:** Organize receitas e despesas, acompanhe o fluxo de caixa e gere relatórios financeiros.
 - **Relatórios e Análises:** Geração de relatórios de vendas, despesas e margem de lucro para uma análise detalhada.
@@ -56,8 +49,8 @@ O [Nome do App] oferece:
 
 ## Guia de Instalação
 
-Para instalar o [Nome do App], siga as instruções abaixo:
-1. **Pré-requisitos:** [Lista de pré-requisitos como Node.js, banco de dados, etc.]
+Para instalar o MoneyMap, siga as instruções abaixo:
+1. **Pré-requisitos:** 
 2. **Clone o Repositório:** 
    ```bash
    git clone https://github.com/seuusuario/nome-do-app.git
@@ -81,15 +74,5 @@ Para obter instruções detalhadas de uso, consulte nossa seção [Guia do Usuá
 
 Deseja contribuir? Consulte a [seção de contribuição](link_para_contribuicao) para saber como configurar o ambiente de desenvolvimento e nossas boas práticas de contribuição.
 
----
 
-## FAQ
-
-Aqui você encontra respostas para as perguntas mais frequentes sobre o [Nome do App].
-
----
-
-## Roadmap
-
-Veja o [Roadmap](link_para_roadmap) para saber mais sobre os próximos passos do projeto e as funcionalidades planejadas.
 
