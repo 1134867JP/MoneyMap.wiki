@@ -66,7 +66,7 @@ O **MoneyMap** adota uma arquitetura de microserviços para garantir escalabilid
 
 1. **Clonar Repositório**:
    ```bash
-   git clone https://github.com/user/moneymap.git
+   git clone https://github.com/1134867JP/MoneyMap
    ```
 2. **Instalação das Dependências**:
    ```bash
@@ -124,8 +124,7 @@ Para garantir a qualidade e funcionamento do **MoneyMap**, foram implementados d
 Acompanhe as atualizações e melhorias do **MoneyMap** nesta seção.
 
 ### Últimas Atualizações
-- **[Data]** - **Versão 1.1.0**: Adição de gráficos interativos e otimização de consultas ao banco de dados.
-- **[Data]** - **Versão 1.0.0**: Lançamento inicial do aplicativo.
+- **25/11/24** - **Versão 0.1.0**.
 
 ---
 
