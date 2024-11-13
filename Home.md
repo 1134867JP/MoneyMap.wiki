@@ -32,10 +32,9 @@
 O **MoneyMap** adota uma arquitetura de microserviços para garantir escalabilidade e independência dos componentes.
 
 - **Frontend**: Desenvolvido com React para uma interface responsiva e intuitiva.
-- **Backend**: Implementado em Node.js com um microserviço financeiro, banco de dados central em PostgreSQL, e APIs REST para comunicação com o frontend.
-- **Banco de Dados**: PostgreSQL para dados de transações, usuários e categorias.
-- **Autenticação**: JWT (JSON Web Token) para segurança e controle de acesso.
-- **Deploy**: Utilização de Docker para ambientes de produção e Kubernetes para gerenciamento de containers.
+- **Backend**: Implementado em Node.js, banco de dados central em SupaBase.
+- **Banco de Dados**: SupaBase para dados de despesa, receita, usuários e categorias.
+- **Autenticação**: SupaBase para segurança e controle de acesso.
 
 ---
 
@@ -43,7 +42,6 @@ O **MoneyMap** adota uma arquitetura de microserviços para garantir escalabilid
 
 ### Funcionalidades principais:
 - **Cadastro de Transações**: Inserção de receitas e despesas com descrição e data.
-- **Relatórios Financeiros**: Visão geral de transações mensais e por categoria.
 - **Dashboard**: Resumo de saldo, gastos e entradas no período.
 - **Categorias Personalizáveis**: Opção para criar e gerenciar categorias de despesas e receitas.
 - **Gráficos e Estatísticas**: Visualização de dados financeiros com gráficos interativos.
@@ -55,7 +53,6 @@ O **MoneyMap** adota uma arquitetura de microserviços para garantir escalabilid
 - **Segurança**: Criptografia de dados sensíveis e uso de autenticação segura.
 - **Desempenho**: Respostas do sistema em menos de 3 segundos para operações principais.
 - **Escalabilidade**: Arquitetura preparada para aumento de usuários e transações.
-- **Confiabilidade**: Backup diário dos dados e failover para recuperação rápida.
 - **Usabilidade**: Interface responsiva e intuitiva, com acessibilidade para todos os dispositivos.
 
 ---
@@ -72,7 +69,7 @@ O **MoneyMap** adota uma arquitetura de microserviços para garantir escalabilid
    ```bash
    npm install
    ```
-3. **Configuração do Ambiente**: Preencher o arquivo `.env` com as variáveis necessárias, como conexão com o banco de dados e configurações de autenticação.
+A VER 3. **Configuração do Ambiente**: Preencher o arquivo `.env` com as variáveis necessárias, como conexão com o banco de dados e configurações de autenticação. A VER 
 
 4. **Inicializar a Aplicação**:
    ```bash
@@ -86,9 +83,7 @@ O **MoneyMap** adota uma arquitetura de microserviços para garantir escalabilid
 O **MoneyMap** possui APIs internas para integração entre frontend e backend. A documentação detalhada para cada endpoint pode ser consultada na seção de documentação de API. Algumas das integrações disponíveis:
 
 - **API de Autenticação**: Gerenciamento de login e registro de usuário.
-- **API de Transações**: Adição, atualização e remoção de receitas e despesas.
-- **API de Relatórios**: Geração de relatórios financeiros com base nas transações.
-
+- **API de Geolocalização**: Inserção de locais referente a despesas efetuadas.
 ---
 
 ## 7. Guia de Uso
@@ -97,7 +92,7 @@ O **MoneyMap** possui APIs internas para integração entre frontend e backend. 
 - **Adição de Transações**: Usuários podem adicionar receitas e despesas através do dashboard principal.
 - **Configuração de Categorias**: Permite o gerenciamento de categorias personalizadas para cada tipo de transação.
 - **Relatórios e Gráficos**: Visualização rápida do saldo e das principais categorias de gastos e receitas.
-
+- **Controle de Despesas e balançao de valores.
 ---
 
 ## 8. Testes e Qualidade
@@ -107,15 +102,13 @@ Para garantir a qualidade e funcionamento do **MoneyMap**, foram implementados d
 - **Testes Unitários**: Cobertura das principais funções e cálculos financeiros.
 - **Testes de Integração**: Verificação das interações entre componentes internos.
 - **Testes de UI/UX**: Avaliação da usabilidade e experiência do usuário em diferentes dispositivos.
-- **Ferramentas Utilizadas**: Jest para testes de backend e Cypress para testes end-to-end no frontend.
 
 ---
 
 ## 9. Manutenção e Suporte
 
 - **Manutenção Preventiva**: Verificação semanal de performance e backup diário dos dados.
-- **Suporte Técnico**: Equipe disponível para correção de bugs e suporte a novas funcionalidades.
-- **Atualizações**: Planejamento de melhorias a cada trimestre.
+- **Atualizações**: Planejamento de melhorias a cada semestre.
 
 ---
 
