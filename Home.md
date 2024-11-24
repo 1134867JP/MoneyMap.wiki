@@ -89,10 +89,10 @@ O **MoneyMap** possui APIs internas para integração entre frontend e backend. 
 ## 7. Guia de Uso
 
 ### Funcionalidades para Usuário:
-- **Adição de Transações**: Usuários podem adicionar receitas e despesas através do dashboard principal.
-- **Configuração de Categorias**: Permite o gerenciamento de categorias personalizadas para cada tipo de transação.
-- **Relatórios e Gráficos**: Visualização rápida do saldo e das principais categorias de gastos e receitas.
-- **Controle de Despesas e balançao de valores.
+- **Adicionar Transações: "Use o dashboard para registrar receitas ou despesas."
+- **Manutenção de Despesas: "Podes realizar a edição ou exclusão das despesas, podendo ter controle de tais."
+- **Configurar Categorias: "Personalize categorias financeiras facilmente."
+- **Notificações: "Podes realizar a configuração de prazos para recebimento de notificações quanto a despesas e receitas."
 ---
 
 ## 8. Testes e Qualidade
