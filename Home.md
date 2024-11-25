@@ -12,7 +12,6 @@
 6. [APIs e Integrações](#apis-e-integracoes)
 7. [Guia de Uso](#guia-de-uso)
 8. [Testes e Qualidade](#testes-e-qualidade)
-9. [Manutenção e Suporte](#manutencao-e-suporte)
 10. [Changelog](#changelog)
 11. [Glossário e Definições](#glossario-e-definicoes)
 
@@ -31,8 +30,8 @@
 
 O **MoneyMap** adota uma arquitetura de microserviços para garantir escalabilidade e independência dos componentes.
 
-- **Frontend**: Desenvolvido com React para uma interface responsiva e intuitiva.
-- **Backend**: Implementado em Node.js, banco de dados central em SupaBase.
+- **Frontend**: Desenvolvido com React Native para uma interface responsiva e intuitiva.
+- **Backend**: Implementado em JavaScript, banco de dados central em SupaBase.
 - **Banco de Dados**: SupaBase para dados de despesa, receita, usuários e categorias.
 - **Autenticação**: SupaBase para segurança e controle de acesso.
 
