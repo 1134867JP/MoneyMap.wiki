@@ -69,7 +69,7 @@ O **MoneyMap** adota uma arquitetura de microserviços para garantir escalabilid
    ```bash
    npm install
    ```
-A VER 3. **Configuração do Ambiente**: Preencher o arquivo `.env` com as variáveis necessárias, como conexão com o banco de dados e configurações de autenticação. A VER 
+3. **Configuração do Ambiente**: Preencher o arquivo `app.json` com as variáveis necessárias, como conexão com o banco de dados e configurações de autenticação. A 
 
 4. **Inicializar a Aplicação**:
    ```bash
