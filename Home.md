@@ -73,7 +73,7 @@ A VER 3. **Configuração do Ambiente**: Preencher o arquivo `.env` com as vari�
 
 4. **Inicializar a Aplicação**:
    ```bash
-   npm start
+   npx expo start
    ```
 
 ---
